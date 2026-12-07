@@ -24,8 +24,8 @@ with the card issuer only after the user confirms. All banks, cards and terms ar
 ## 2. Setup
 
 ```bash
-git clone https://github.com/2025ab05180/Sem3-Conversational-AI-Assignment-1.git
-cd Sem3-Conversational-AI-Assignment-1
+git clone https://github.com/2025ab05180/Sem3-Conv-AI-Assignment-1.git
+cd Sem3-Conv-AI-Assignment-1
 git checkout assignment-1          # the Phase I snapshot
 
 python -m venv .venv
